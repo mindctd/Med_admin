@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667939145983",
+    "project_id": "medadmin-app",
+    "storage_bucket": "medadmin-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667939145983:android:b1fd7c83a7a14d191624ca",
+        "android_client_info": {
+          "package_name": "com.example.flutter_med_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2cyBdyLdQtiB3GK59zJuY5ng0Kgb5Pxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
